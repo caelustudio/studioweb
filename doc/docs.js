@@ -44,7 +44,7 @@ window.DOCS = {
           "synced": true,
           "body": [
             "<p>第三方网站可以用标准 <strong>OAuth 2.0 授权码模式 + PKCE</strong> 接入 Caelus Studio 账号，让用户用 Star ID 登录你的站点，拿到 Star ID / 昵称 / 邮箱（按授权范围）。</p>",
-            "<ul><li>服务地址：<code>https://caelus-terminal.app.workbuddy.host</code></li><li>授权页：<code>/oauth/authorize</code></li><li>令牌：<code>/oauth/token</code></li><li>用户资料：<code>/oauth/userinfo</code></li><li>撤销：<code>/oauth/revoke</code></li><li>自动发现：<code>/oauth/metadata</code>（也挂在 <code>/.well-known/oauth-authorization-server</code>）</li></ul>",
+            "<ul><li>服务地址：<code>https://terminal.caelus.top</code></li><li>授权页：<code>/oauth/authorize</code></li><li>令牌：<code>/oauth/token</code></li><li>用户资料：<code>/oauth/userinfo</code></li><li>撤销：<code>/oauth/revoke</code></li><li>自动发现：<code>/oauth/metadata</code>（也挂在 <code>/.well-known/oauth-authorization-server</code>）</li></ul>",
             "<h3>登记应用（拿 client_id）</h3>",
             "<p>由 Caelus Studio 管理员在终端控制台 → <strong>接入应用 / OAuth 2.0</strong> 页登记，或用管理接口：</p>",
             "<p>返回：</p>",
@@ -55,7 +55,7 @@ window.DOCS = {
             "<p>SDK 方法：</p>",
             "<div class=\"doc-table-wrap\"><table><tr><th>方法</th><th>说明</th></tr><tr><td><code>login()</code></td><td>跳转授权页（自动生成 PKCE + state）</td></tr><tr><td><code>handleRedirect()</code></td><td>回调页用 ?code= 换 token，自动清理 URL</td></tr><tr><td>token() / isLoggedIn()</td><td>读取本地令牌</td></tr><tr><td><code>user()</code></td><td>取用户资料，token 过期自动用 refresh_token 续期</td></tr><tr><td><code>refresh()</code></td><td>手动续期</td></tr><tr><td><code>logout()</code></td><td>本地清除 + 服务端撤销</td></tr><tr><td><code>requireLogin()</code></td><td>上面的一行式封装</td></tr></table></div>",
             "<p>令牌存在 <code>localStorage</code> 的 <code>caelus_oauth_token</code>。</p>",
-            "<p>在线演示：<a href=\"https://caelus-terminal.app.workbuddy.host/examples/oauth-demo.html\" target=\"_blank\" rel=\"noopener\">https://caelus-terminal.app.workbuddy.host/examples/oauth-demo.html</a></p>",
+            "<p>在线演示：<a href=\"https://terminal.caelus.top/examples/oauth-demo.html\" target=\"_blank\" rel=\"noopener\">https://terminal.caelus.top/examples/oauth-demo.html</a></p>",
             "<h3>自己写后端（机密客户端）</h3>",
             "<h3>3.1 跳授权</h3>",
             "<p>用户登录 + 同意后，浏览器被 302 到 <code>redirect_uri?code=...&amp;state=...</code>；拒绝则回 <code>error=access_denied</code>。 同一用户、同一应用、同一 scope 已授权过时会<strong>静默放行</strong>（不再弹确认）；加 <code>prompt=consent</code> 可强制重新确认。</p>",

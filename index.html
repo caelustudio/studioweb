@@ -2150,7 +2150,7 @@ h1,h2,h3,h4,h5,h6{font-weight:500 !important;-webkit-text-stroke:.3px currentCol
     var tk = m ? decodeURIComponent(m[1]) : '';
     if (!tk) { try { tk = localStorage.getItem('starid_token') || ''; } catch (_) {} }
     if (!tk) return;
-    fetch('https://caelus-terminal.app.workbuddy.host/api/auth/me', {
+    fetch('https://terminal.caelus.top/api/auth/me', {
       method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ token: tk })
     }).then(function (r) { return r.json(); }).then(function (r) {
       if (!r || !r.ok || !r.user) return;
