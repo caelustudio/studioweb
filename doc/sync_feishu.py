@@ -62,7 +62,13 @@ def extract_title_and_body(text):
     if h1 is None:
         return None, []
     rest = lines[i + 1:]
-    # 飞书页面：标题第一处是目录首行，第二处才是正文起点
+    # 飞书页面：TOC 里标题可能重复多次（如更新日志出现 3 次），按"第 N 次出现"不可靠。
+    # 正文里的「X月X日修改」每篇有且仅有一处，且紧跟在 TOC 之后 —— 用它作为正文起点。
+    mod = re.compile(r'^(\d+月\d+日|昨天|今天|\d+\s*小时前)修改$')
+    for j, l in enumerate(rest):
+        if mod.match(l):
+            return h1, rest[j + 1:]
+    # 兜底：没有修改日期时退回旧的「标题第二次出现」逻辑
     hits = [j for j, l in enumerate(rest) if l == h1]
     body = rest[hits[1] + 1:] if len(hits) >= 2 else (rest[hits[0] + 1:] if hits else rest)
     return h1, body
@@ -171,6 +177,7 @@ def clean_lines(body):
 def inline(s):
     s = s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
     s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
+    s = re.sub(r'__(.+?)__', r'<strong>\1</strong>', s)
     s = re.sub(r'`(.+?)`', r'<code>\1</code>', s)
     s = re.sub(r'\[(.+?)\]\((.+?)\)', r'<a href="\2" target="_blank" rel="noopener">\1</a>', s)
     s = re.sub(r'(?<!["\'>=])(https?://[^\s\uff0c\u3002\uff09\u3001\uff1b]+)',
