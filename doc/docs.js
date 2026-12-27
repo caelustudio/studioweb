@@ -1040,7 +1040,7 @@ window.DOCS = {
           "id": "studio/credits",
           "title": "Caelus Studio 感谢名单",
           "desc": "赞助支持者、技术社区与 QQ 群成员名单。",
-          "updated": "2026-09-27",
+          "updated": "2026-12-27",
           "synced": true,
           "body": [
             "<h3>赞助支持者</h3>",
@@ -1060,7 +1060,7 @@ window.DOCS = {
             "<p>感谢各类技术论坛、设计社区及开源项目贡献者，你们的奇思妙想与无私分享，为 Caelus Studio 产品的交互逻辑与视觉呈现提供了宝贵的参考。</p>",
             "<h3>工作室 QQ 群成员名单</h3>",
             "<p>（此处为 QQ 群成员昵称、排名不分先后）</p>",
-            "<ul><li>Orange</li><li>BYD（）</li><li>iamaBeetroot</li><li>Find</li><li>I'm enjoying life [Meow\\~]</li><li>临空牧野｜Quaoar DEV 无思路暂停中</li><li>欧德张OldZhang</li><li>戌犬·朱狼</li><li>失窗</li><li>Struggling.</li><li>TANG</li><li>win_wjh</li><li>爷们儿（）</li></ul>",
+            "<ul><li>Orange</li><li>BYD（）</li><li>你好!</li><li>Q群管家</li><li>TheSheep</li><li>Beetroot_</li><li>Caelus 站点可用性监测</li><li>Find</li><li>Haru</li><li>宏观英寸_MacroInch</li><li>I'm enjoying life [Meow~]</li><li>欧德张OldZhang</li><li>戌犬·朱狼</li><li>事阿远捏_</li><li>失窗</li><li>Struggling.</li><li>Swimming</li><li>TANG</li><li>win_wjh|Windows（周末能在）</li><li>wuyan_mc 喵～</li><li>野鸮</li><li>临空</li></ul>",
             "<h3>版权声明</h3>",
             "<p>本名单由 Caelus Studio 整理发布。名单中所涉第三方商标、名称及资源版权均归各自所有者所有。</p>",
             "<p>Caelus Studio 保留对赞助者昵称展示形式的修改权及违规者移出名单的权利。</p>",
