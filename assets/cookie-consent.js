@@ -77,10 +77,11 @@
   /* ---------- 弹层 ---------- */
   function syncForm() {
     var s = current();
+    var isNew = !state; // 首次访问：统计默认勾上，用户可自行取消
     var p = document.getElementById('cookieCatPref');
     var a = document.getElementById('cookieCatStat');
     if (p) p.checked = s.preferences;
-    if (a) a.checked = s.analytics;
+    if (a) a.checked = isNew ? true : s.analytics;
   }
 
   function close() {
