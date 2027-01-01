@@ -466,7 +466,7 @@ h1,h2,h3,h4,h5,h6{font-weight:500 !important;-webkit-text-stroke:.3px currentCol
     }
 
     // 语言切换后按新语言重绘（文案由 JS 动态生成，不经过字典扫描）
-    // 注意：本段内联脚本先于 i18n.js 执行，需要等它加载完成
+    // 注意：本段内联脚本先于 i18n.js?v=20270101 执行，需要等它加载完成
     (function bindLang() {
       if (window.CaelusI18n && window.CaelusI18n.onChange) {
         window.CaelusI18n.onChange(function () { if (lastData) render(lastData); else load(); });
@@ -503,6 +503,6 @@ h1,h2,h3,h4,h5,h6{font-weight:500 !important;-webkit-text-stroke:.3px currentCol
       <button type="button" id="cookieAccept" class="is-primary">全部接受</button>
     </div>
   </div>
-<script src="../i18n.js"></script>
+<script src="../i18n.js?v=20270101"></script>
 </body>
 </html>
