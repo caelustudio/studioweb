@@ -329,7 +329,10 @@
     "自主选择": ["自主选择", "自主選擇", "Your choice"],
     "你可以匿名浏览大部分内容；如需购买、订阅或使用 Star ID 登录第三方应用，可以自愿注册账号。所有账户数据均可一键删除。": ["你可以匿名浏览大部分内容；如需购买、订阅或使用 Star ID 登录第三方应用，可以自愿注册账号。所有账户数据均可一键删除。", "你可以匿名瀏覽大部分內容；如需購買、訂閱或使用 Star ID 登入第三方應用，可以自願註冊帳號。所有帳戶資料均可一鍵刪除。", "Most content can be browsed anonymously. To buy, subscribe, or sign in to third-party apps with a Star ID, you can register voluntarily — and delete all account data in one click."],
     "匿名浏览时不收集任何个人信息；注册 Star ID 仅需邮箱与密码，手机号与地址为可选补充，能不收集的坚决不收集。": ["匿名浏览时不收集任何个人信息；注册 Star ID 仅需邮箱与密码，手机号与地址为可选补充，能不收集的坚决不收集。", "匿名瀏覽時不收集任何個人資訊；註冊 Star ID 僅需信箱與密碼，手機號與地址為可選補充，能不收集的堅決不收集。", "No personal information is collected while browsing anonymously. A Star ID needs only an email and password; phone and address are optional. If we can avoid collecting it, we do."],
-    "匿名浏览时不收集任何个人信息；注册 Star ID 仅需邮箱与密码，手机号与地址为可选补充，能不收集的坚决不收集。": ["匿名浏览时不收集任何个人信息；注册 Star ID 仅需邮箱与密码，手机号与地址为可选补充，能不收集的坚决不收集。", "匿名瀏覽時不收集任何個人資訊；註冊 Star ID 僅需信箱與密碼，手機號與地址為可選補充，能不收集的堅決不收集。", "No personal information is collected while browsing anonymously. A Star ID needs only an email and password; phone and address are optional. If we can avoid collecting it, we do."],
+
+    // 导航页卡片
+    "发帖、评论、关注，和工作室聊设计。": ["发帖、评论、关注，和工作室聊设计。", "發帖、評論、關注，和工作室聊設計。", "Post, comment, follow — chat about design with the studio."],
+    "实时查看各站点可用性与运行状态。": ["实时查看各站点可用性与运行状态。", "即時查看各站點可用性與運行狀態。", "Check live availability and status of every site."],
   };
 
   var LABEL = { 'zh-CN': '简', 'zh-TW': '繁', 'en': 'EN' };
